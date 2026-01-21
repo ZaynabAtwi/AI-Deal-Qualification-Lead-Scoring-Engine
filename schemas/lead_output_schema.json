@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Lead Intelligence Decision Packet",
+  "type": "object",
+  "required": [
+    "lead_score",
+    "buyer_type",
+    "estimated_budget_range",
+    "urgency",
+    "deal_probability",
+    "recommended_action",
+    "risk_flags"
+  ],
+  "properties": {
+    "lead_id": {
+      "type": ["string", "integer"]
+    },
+    "lead_score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "buyer_type": {
+      "type": "string",
+      "enum": [
+        "Serious Buyer",
+        "Investor",
+        "Research-phase Prospect",
+        "Low-intent / time-waster"
+      ]
+    },
+    "estimated_budget_range": {
+      "type": "string"
+    },
+    "urgency": {
+      "type": "string",
+      "enum": ["Low", "Medium", "High"]
+    },
+    "deal_probability": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "recommended_action": {
+      "type": "string",
+      "enum": [
+        "Immediate agent callback",
+        "Schedule viewing",
+        "Nurture sequence",
+        "Defer or discard"
+      ]
+    },
+    "risk_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
