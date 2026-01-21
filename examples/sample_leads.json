@@ -1,0 +1,40 @@
+[
+  {
+    "lead_id": "L-1001",
+    "message": "Looking to buy a 2-bedroom apartment in Downtown. Budget around 380k. Need to move in this month.",
+    "property_type": "apartment",
+    "location": "Downtown",
+    "timeline": "this month",
+    "channel": "whatsapp"
+  },
+  {
+    "lead_id": "L-1002",
+    "message": "Just browsing. What are prices in Marina? Maybe next year.",
+    "location": "Marina",
+    "channel": "instagram"
+  },
+  {
+    "lead_id": "L-1003",
+    "message": "Investor looking for rental yield in Miami condo. Budget 600k.",
+    "property_type": "condo",
+    "location": "Miami",
+    "timeline": "within weeks",
+    "channel": "email"
+  },
+  {
+    "lead_id": "L-1004",
+    "message": "Need a villa in the suburb, max 200k. No rush.",
+    "property_type": "villa",
+    "location": "Suburb",
+    "timeline": "no rush",
+    "channel": "form"
+  },
+  {
+    "lead_id": "L-1005",
+    "message": "Need office space in Austin, 450-500k, can view this week.",
+    "property_type": "office",
+    "location": "Austin",
+    "timeline": "this week",
+    "channel": "call"
+  }
+]
